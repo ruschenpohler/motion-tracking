@@ -1,0 +1,32 @@
+# Directories
+old/
+.venv/
+
+# Impl plans
+impl-plan*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Video / data (large files)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.csv
+*.json
+!pyproject.toml
